@@ -1,0 +1,22 @@
+{
+  "paper_count": 4916,
+  "vector_dimension": 256,
+  "tfidf_feature_count": 30000,
+  "index_type": "IndexFlatIP",
+  "similarity": "cosine_similarity_via_normalized_inner_product",
+  "config": {
+    "max_features": 30000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "requested_dimensions": 256,
+    "random_state": 42
+  },
+  "input_file": "/mnt/data/deploy_work/data/processed/papers_clean.json",
+  "build_time_seconds": 3.481
+}

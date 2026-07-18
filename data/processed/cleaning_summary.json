@@ -1,0 +1,284 @@
+{
+  "raw_record_count": 5000,
+  "clean_record_count": 4916,
+  "duplicate_records_removed": 84,
+  "unique_author_count": 8404,
+  "unique_institution_count": 104,
+  "unique_school_count": 18,
+  "year_min": 1998,
+  "year_max": 2026,
+  "missing_title_count": 0,
+  "missing_author_count": 0,
+  "missing_abstract_count": 32,
+  "missing_author_keywords_count": 621,
+  "missing_doi_count": 795,
+  "unidentified_school_count": 799,
+  "top_schools": [
+    [
+      "School of Automation",
+      979
+    ],
+    [
+      "School of Computer Science and Technology",
+      657
+    ],
+    [
+      "School of Materials and Energy",
+      578
+    ],
+    [
+      "School of Electromechanical Engineering",
+      559
+    ],
+    [
+      "School of Information Engineering",
+      510
+    ],
+    [
+      "School of Physics and Optoelectronic Engineering",
+      397
+    ],
+    [
+      "School of Mathematics and Statistics",
+      277
+    ],
+    [
+      "School of Management",
+      250
+    ],
+    [
+      "School of Integrated Circuits",
+      195
+    ],
+    [
+      "School of Art and Design",
+      117
+    ],
+    [
+      "School of Chemical Engineering and Light Industry",
+      109
+    ],
+    [
+      "School of Economics",
+      79
+    ],
+    [
+      "School of Environmental Science and Engineering",
+      79
+    ],
+    [
+      "School of Civil and Transportation Engineering",
+      66
+    ],
+    [
+      "School of Advanced Manufacturing",
+      38
+    ]
+  ],
+  "top_author_keywords": [
+    [
+      "deep learning",
+      83
+    ],
+    [
+      "optimization",
+      54
+    ],
+    [
+      "feature extraction",
+      48
+    ],
+    [
+      "mechanical properties",
+      45
+    ],
+    [
+      "evolutionary algorithm",
+      42
+    ],
+    [
+      "attention mechanism",
+      34
+    ],
+    [
+      "microstructure",
+      32
+    ],
+    [
+      "training",
+      29
+    ],
+    [
+      "transfer learning",
+      26
+    ],
+    [
+      "machine learning",
+      26
+    ],
+    [
+      "adaptive control",
+      24
+    ],
+    [
+      "convolutional neural network",
+      24
+    ],
+    [
+      "sensors",
+      24
+    ],
+    [
+      "convergence",
+      23
+    ],
+    [
+      "artificial intelligence",
+      23
+    ],
+    [
+      "graphene",
+      23
+    ],
+    [
+      "stability",
+      22
+    ],
+    [
+      "multi-objective optimization",
+      22
+    ],
+    [
+      "thermal conductivity",
+      22
+    ],
+    [
+      "dictionary learning",
+      22
+    ]
+  ],
+  "top_journals": [
+    [
+      "IEEE ACCESS",
+      50
+    ],
+    [
+      "CERAMICS INTERNATIONAL",
+      43
+    ],
+    [
+      "INFORMATION SCIENCES",
+      38
+    ],
+    [
+      "APPLIED SCIENCES-BASEL",
+      38
+    ],
+    [
+      "JOURNAL OF ALLOYS AND COMPOUNDS",
+      35
+    ],
+    [
+      "JOURNAL OF MATERIALS SCIENCE-MATERIALS IN ELECTRONICS",
+      31
+    ],
+    [
+      "ENERGY",
+      31
+    ],
+    [
+      "SENSORS",
+      30
+    ],
+    [
+      "APPLIED THERMAL ENGINEERING",
+      29
+    ],
+    [
+      "SUSTAINABILITY",
+      28
+    ],
+    [
+      "APPLIED INTELLIGENCE",
+      26
+    ],
+    [
+      "IEEE ANTENNAS AND WIRELESS PROPAGATION LETTERS",
+      24
+    ],
+    [
+      "JOURNAL OF ENERGY STORAGE",
+      23
+    ],
+    [
+      "ELECTRONICS",
+      23
+    ],
+    [
+      "GREEN ENERGY AND SUSTAINABLE DEVELOPMENT I",
+      22
+    ]
+  ],
+  "top_authors": [
+    [
+      "Liu, Bo",
+      82
+    ],
+    [
+      "Wang, Bo",
+      79
+    ],
+    [
+      "Xiao, Yanshan",
+      78
+    ],
+    [
+      "Cheng, Lianglun",
+      77
+    ],
+    [
+      "Wu, Fugen",
+      76
+    ],
+    [
+      "Dong, Huafeng",
+      72
+    ],
+    [
+      "Ling, Bingo Wing-Kuen",
+      72
+    ],
+    [
+      "Liu, Hai-Lin",
+      71
+    ],
+    [
+      "Zhang, Haiyan",
+      70
+    ],
+    [
+      "Cai, Shuting",
+      66
+    ],
+    [
+      "Yan, Qiusheng",
+      66
+    ],
+    [
+      "Zhang, Xin",
+      58
+    ],
+    [
+      "Xiong, Xiaoming",
+      54
+    ],
+    [
+      "Zhang, Yun",
+      54
+    ],
+    [
+      "Cai, Nian",
+      50
+    ]
+  ]
+}

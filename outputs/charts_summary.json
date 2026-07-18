@@ -1,0 +1,59 @@
+{
+  "paper_count": 4916,
+  "author_count": 8404,
+  "year_min": 1998,
+  "year_max": 2026,
+  "peak_publication_year": {
+    "year": 2024,
+    "paper_count": 624
+  },
+  "peak_citation_year": {
+    "year": 2011,
+    "citation_count": 7960
+  },
+  "top_keyword": {
+    "name": "Deep Learning",
+    "count": 83
+  },
+  "top_school": {
+    "name": "School of Automation",
+    "count": 979
+  },
+  "top_journal": {
+    "name": "IEEE ACCESS",
+    "count": 50
+  },
+  "top_author": {
+    "name": "Liu, Bo",
+    "count": 82
+  },
+  "top_research_area": {
+    "name": "Engineering",
+    "count": 2022
+  },
+  "highest_productivity_age_group": {
+    "age_group": "16-20",
+    "author_count": 856,
+    "average_paper_count": 3.8
+  },
+  "chart_files": [
+    "outputs/charts/01_yearly_publication_trend.png",
+    "outputs/charts/02_yearly_citation_trend.png",
+    "outputs/charts/03_top_keywords.png",
+    "outputs/charts/04_school_publications.png",
+    "outputs/charts/05_top_journals.png",
+    "outputs/charts/06_top_authors.png",
+    "outputs/charts/07_top_research_areas.png",
+    "outputs/charts/08_academic_age_productivity.png"
+  ],
+  "table_files": [
+    "outputs/tables/yearly_publications.csv",
+    "outputs/tables/yearly_citations.csv",
+    "outputs/tables/top_keywords.csv",
+    "outputs/tables/top_schools.csv",
+    "outputs/tables/top_journals.csv",
+    "outputs/tables/top_authors.csv",
+    "outputs/tables/top_research_areas.csv",
+    "outputs/tables/academic_age_productivity.csv"
+  ]
+}
